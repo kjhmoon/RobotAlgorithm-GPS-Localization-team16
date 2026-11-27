@@ -23,11 +23,11 @@
 clear all; close all; clc;
 fprintf('실행 파일: %s\n', which('main'));
 
-port     = 'COM5';                          % 아두이노 IDE에서 확인 가능
+port     = 'COM3';                          % 아두이노 IDE에서 확인 가능
 srcDir   = fileparts(mfilename('fullpath'));            % 이 파일이 있는 폴더 (상대 위치 기준)
 mapFile  = fullfile(srcDir, 'campus.geojson');
 viewSize = 200;
-logFile  = '';                              % csv 파일 명 지정 (예: 'star_log.csv' -> 이 폴더에 저장)
+logFile  = 'star_log.csv';                  % csv 파일 명 지정 (이 폴더에 저장, 이어서 기록됨. 끄려면 '')
 if ~isempty(logFile)
     logFile = fullfile(srcDir, logFile);
 end
