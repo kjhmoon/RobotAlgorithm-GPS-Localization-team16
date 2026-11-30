@@ -23,14 +23,18 @@ python src/check_environment.py
 - [자기소개](2021245017_공지혁.md)
 - [참여자 정보](team.md)
 
-## 2주차 진행 중
+## 2주차 제출물
 
 - [실행법·칼만 필터 구현·하이퍼파라미터](week2/README.md)
-- 보고서는 실외 측정 후 작성
+- [보고서 PDF](week2/reports/team16_week2.pdf)
+- [실행 영상 (30초, 10.7배속)](week2/reports/team16_week2_video_30s.mp4)
+- [별 궤적 기록](week2/src/star_log.csv)
 
 ## 폴더 구조
 
 - `src/`: 프로젝트 작업 코드 (2주차: Arduino 스케치, MATLAB 칼만 필터)
 - `week1/src/`: 1주차 제출 코드
 - `week1/reports/`: 1주차 보고서 및 그림
+- `week2/reports/`: 2주차 보고서, 실행 영상, 그림
+- `tools/`: 보고서 생성 스크립트
 - `week2/` ~ `week4/`: 주차별 제출 폴더

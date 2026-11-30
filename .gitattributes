@@ -3,3 +3,4 @@
 *.ttf binary
 *.py text eol=lf
 *.md text eol=lf
+*.mp4 binary

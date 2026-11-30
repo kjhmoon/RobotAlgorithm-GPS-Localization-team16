@@ -1,0 +1,13 @@
+log: week2/src/star_log.csv
+rows 330, fix 330, 21:55:45 ~ 22:01:16 (332 s)
+RMSE  sensor 3.51 m   kalman 2.16 m   (reduction 38 %)
+mean  sensor 3.08 m   kalman 1.92 m
+p95   sensor 6.25 m   kalman 3.81 m
+max   sensor 11.32 m   kalman 5.44 m
+kalman closer than sensor: 77 % of samples
+kalman error inside 95% circle: 100 % of samples
+kalman std: mean 1.99 m, final 1.99 m
+star extent E 55.1 m x N 42.7 m, path 265 m, start-end 5.7 m
+stops found: 5 [30s] [13s] [20s] [4s] [13s]
+star tips (walk order) at sample # 7, 85, 155, 220, 272
+star line length V1-V2-V3-V4-V5-V1 (m): 48.3, 43.5, 46.7, 54.5, 55.4  (mean 49.7)

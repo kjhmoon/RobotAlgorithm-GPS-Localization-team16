@@ -68,7 +68,29 @@ matlab -r "run(fullfile('week2', 'src', 'main.m'))"
 | `viewSize` | 200 m | 지도 창에 보이는 범위 |
 | `logFile` | `'star_log.csv'` | 별 궤적 기록을 `main.m` 폴더에 저장 (`''`이면 저장 안 함) |
 
+## 측정 결과 (2026-11-30, 원주 캠퍼스 실외)
+
+| 항목 | 결과 |
+| --- | --- |
+| 기록 | `src/star_log.csv`, 330행 (21:55:45~22:01:16), 전 구간 위치 확보 |
+| RMSE (원래 GPS 기준) | 센서 3.51 m → Kalman 2.16 m (38% 감소) |
+| 최대 오차 | 센서 11.32 m → Kalman 5.44 m |
+| 별 크기 | 직선 5개 평균 49.7 m (43.5~55.4 m), 동서 55 m × 남북 43 m |
+
+- [보고서 PDF](reports/team16_week2.pdf) ([원고 Markdown](reports/team16_week2.md))
+- [실행 영상 30초](reports/team16_week2_video_30s.mp4): 원본 5분 20초를 10.7배속 (과제 2.2)
+- [별 궤적 지도 창](reports/figures/star_map_window.png), [직접 캡처](reports/figures/star_capture.png), [로그로 다시 그린 궤적](reports/figures/star_trajectory.png) (과제 2.3)
+
+### 보고서 그림·PDF 다시 만들기 (선택)
+
+Python 3.10 이상에서 저장소 최상위 폴더 기준으로 실행합니다. `star_log.csv`에서 그림 2개와 수치(`reports/star_stats.txt`), PDF를 만듭니다.
+
+```powershell
+python -m pip install -r requirements-report.txt
+python tools/build_week2_report.py
+```
+
 ## 폴더
 
-- `src/`: 2주차 코드 (`GPS_LLA/GPS_LLA.ino`, `main.m`, 제공된 지도·시리얼 함수, `campus.geojson`)
-- `reports/`: 보고서 PDF와 그림 (실외 측정 후 작성)
+- `src/`: 2주차 코드 (`GPS_LLA/GPS_LLA.ino`, `main.m`, 제공된 지도·시리얼 함수, `campus.geojson`), 측정 기록 `star_log.csv`
+- `reports/`: 보고서 PDF·원고, 실행 영상, 그림

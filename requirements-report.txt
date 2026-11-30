@@ -1,3 +1,5 @@
-# Optional: regenerate the report and its original concept figures.
+# Optional: regenerate the reports and their figures (Python 3.10+).
 reportlab>=4.2,<6
 Pillow>=10,<13
+matplotlib>=3.8
+numpy>=1.26
