@@ -262,6 +262,7 @@ def write_stats(st):
 def markup(text):
     text = escape(text)
     text = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", text)
+    text = text.replace("²", "<super>2</super>")   # 유니코드 위첨자 대신 태그 사용
     return re.sub(r"`([^`]+)`", r"\1", text)
 
 
